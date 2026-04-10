@@ -1,6 +1,6 @@
 # Polymarket Trading Bot — Polymarket Arbitrage Trading Bot & Automation Toolkit
 
-[![GitHub stars](https://img.shields.io/github/stars/code-love-us/polymarket-arbitrage-trading-bot-tools?style=social)](https://github.com/code-love-us/polymarket-arbitrage-trading-bot-tools)
+[![GitHub stars](https://img.shields.io/github/stars/cholo-fresa/polymarket-arbitrage-trading-bot-tools?style=social)](https://github.com/cholo-fresa/polymarket-arbitrage-trading-bot-tools)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![Polymarket](https://img.shields.io/badge/Polymarket-prediction%20markets-6366f1)](https://polymarket.com)
 
@@ -10,7 +10,7 @@ This suite is **educational and experimental**. Use **simulation / dry-run** fir
 
 | Resource | Link |
 |----------|------|
-| **Repository** | [github.com/code-love-us/polymarket-arbitrage-trading-bot-tools](https://github.com/code-love-us/polymarket-arbitrage-trading-bot-tools) |
+| **Repository** | [github.com/cholo-fresa/polymarket-arbitrage-trading-bot-tools](https://github.com/cholo-fresa/polymarket-arbitrage-trading-bot-tools) |
 | **Contact (Telegram)** | [@AlterEgo_Eth](https://t.me/AlterEgo_Eth) |
 
 The **[Poly-Tutor](https://github.com/Poly-Tutor)** org also publishes **Rust** Polymarket bots on **5m**, **15m**, and **1h** horizons with **different strategies** than this Python suite—see the table below.
@@ -130,7 +130,7 @@ Suite index: [`bots/README.md`](bots/README.md).
 ## Installation
 
 ```bash
-git clone https://github.com/code-love-us/polymarket-arbitrage-trading-bot-tools.git
+git clone https://github.com/cholo-fresa/polymarket-arbitrage-trading-bot-tools.git
 cd polymarket-arbitrage-trading-bot-tools
 ```
 
