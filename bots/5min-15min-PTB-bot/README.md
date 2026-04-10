@@ -5,7 +5,7 @@ A Python bot for Polymarket **BTC Up/Down** markets in **5-minute** or **15-minu
 | Resource | Link |
 |----------|------|
 | **Suite overview** | [Repository README](../../README.md) |
-| **GitHub** | [PrinceSoni2002/polymarket-arbitrage-trading-bot-tools](https://github.com/PrinceSoni2002/polymarket-arbitrage-trading-bot-tools.git) |
+| **GitHub** | [B-I-U-S/polymarket-arbitrage-trading-bot-tools](https://github.com/B-I-U-S/polymarket-arbitrage-trading-bot-tools.git) |
 | **Telegram** | [@AlterEgo_Eth](https://t.me/AlterEgo_Eth) |
 
 ---
