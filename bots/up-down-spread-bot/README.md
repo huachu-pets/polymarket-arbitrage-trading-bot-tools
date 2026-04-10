@@ -6,7 +6,7 @@ Automated execution for Polymarket **5- or 15-minute** crypto Up/Down markets. R
 |----------|------|
 | **Suite overview** | [Repository README](../../README.md) |
 | **Full guide** | [docs/README.md](docs/README.md) |
-| **GitHub** | [B-I-U-S/polymarket-arbitrage-trading-bot-tools](https://github.com/B-I-U-S/polymarket-arbitrage-trading-bot-tools.git) |
+| **GitHub** | [code-love-us/polymarket-arbitrage-trading-bot-tools](https://github.com/code-love-us/polymarket-arbitrage-trading-bot-tools.git) |
 | **Telegram** | [@AlterEgo_Eth](https://t.me/AlterEgo_Eth) |
 
 ---
@@ -66,7 +66,7 @@ Automated execution for Polymarket **5- or 15-minute** crypto Up/Down markets. R
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/B-I-U-S/polymarket-arbitrage-trading-bot-tools.git
+git clone https://github.com/code-love-us/polymarket-arbitrage-trading-bot-tools.git
 cd polymarket-arbitrage-trading-bot-tools/bots/up-down-spread-bot
 ```
 
